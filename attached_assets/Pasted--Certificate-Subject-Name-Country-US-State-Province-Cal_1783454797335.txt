@@ -1,0 +1,122 @@
+
+Certificate
+Subject Name
+Country
+US
+State/Province
+California
+Locality
+San Francisco
+Organization
+Netlify, Inc
+Common Name
+*.netlify.app
+Issuer Name
+Country
+US
+Organization
+DigiCert Inc
+Common Name
+DigiCert Global G2 TLS RSA SHA256 2020 CA1
+Validity
+Not Before
+Mon, 16 Feb 2026 00:00:00 GMT
+Not After
+Fri, 19 Mar 2027 23:59:59 GMT
+Subject Alt Names
+DNS Name
+*.netlify.app
+DNS Name
+netlify.app
+Public Key Info
+Algorithm
+Elliptic Curve
+Key Size
+256
+Public Value
+04:64:C3:AB:83:A1:9F:9B:F7:FF:E5:00:BF:41:AE:CD:D1:CD:1C:5D:8D:4D:62:FB:0E:E4:90:33:13:2D:B5:45:91:E6:7A:26:A0:5E:01:AE:25:84:FB:D5:88:23:7E:13:7E:A9:D3:A5:DE:69:2D:91:69:C3:12:86:5A:94:02:42:28
+Miscellaneous
+Serial Number
+0C:D5:D0:AF:B0:61:1B:5B:D9:D6:92:53:5C:0C:A7:C4
+Signature Algorithm
+SHA-256 with RSA Encryption
+Version
+3
+Download
+PEM (cert)PEM (chain)
+Fingerprints
+SHA-256
+BC:3A:81:34:C2:1A:84:2E:64:EA:34:D4:88:82:6D:D2:BA:50:F5:9A:3B:CB:AE:D1:E6:B7:1A:42:42:DE:14:78
+SHA-1
+34:CF:A1:69:24:C8:27:24:03:C7:7C:E7:F2:A1:8C:86:4A:EB:8B:FA
+[This extension has been marked as critical, meaning that clients must reject the certificate if they do not understand it.]
+Basic Constraints
+Certificate Authority
+No
+[This extension has been marked as critical, meaning that clients must reject the certificate if they do not understand it.]
+Key Usages
+Purposes
+Digital Signature, Key Agreement
+Extended Key Usages
+Purposes
+Server Authentication
+Subject Key ID
+Key ID
+3E:6A:BE:6E:25:AC:12:10:AB:BE:F1:EB:A7:A9:BC:6D:88:7D:54:8F
+Authority Key ID
+Key ID
+74:85:80:C0:66:C7:DF:37:DE:CF:BD:29:37:AA:03:1D:BE:ED:CD:17
+CRL Endpoints
+Distribution Point
+http://crl3.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crl
+Distribution Point
+http://crl4.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crl
+Authority Info (AIA)
+Location
+http://ocsp.digicert.com
+Method
+Online Certificate Status Protocol (OCSP)
+Location
+http://cacerts.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crt
+Method
+CA Issuers
+Certificate Policies
+Policy
+Certificate Type ( 2.23.140.1.2.2 )
+Value
+Organization Validation
+Qualifier
+Practices Statement ( 1.3.6.1.5.5.7.2.1 )
+Value
+http://www.digicert.com/CPS
+Embedded SCTs
+Log Name
+Cloudflare 'Nimbus2027'
+Log ID
+4C:63:DC:98:E5:9C:1D:AB:88:F6:1E:8A:3D:DE:AE:8F:AB:44:A3:37:7B:5F:9B:94:C3:FB:A1:9C:FC:C1:BE:26
+Signature Algorithm
+SHA-256 ECDSA
+Version
+1
+Timestamp
+Mon, 16 Feb 2026 15:11:54 GMT
+Log Name
+Sectigo 'Tiger2027h1'
+Log ID
+1C:9F:68:2C:E9:FA:F0:45:69:50:F8:1B:96:8A:87:DD:DB:32:10:D8:4C:E6:C8:B2:E3:82:52:4A:C4:CF:59:9F
+Signature Algorithm
+SHA-256 ECDSA
+Version
+1
+Timestamp
+Mon, 16 Feb 2026 15:11:54 GMT
+Log Name
+Let's Encrypt 'Sycamore2027h1'
+Log ID
+8E:CA:47:0B:AC:DE:6A:F3:A2:06:B0:A4:7A:84:B7:46:FE:1F:C6:BF:95:3E:25:E6:9B:4E:E4:02:48:F3:C6:E8
+Signature Algorithm
+SHA-256 ECDSA
+Version
+1
+Timestamp
+Mon, 16 Feb 2026 15:11:54 GMT 
